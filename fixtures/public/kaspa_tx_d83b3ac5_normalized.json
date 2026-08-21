@@ -1,0 +1,63 @@
+{
+  "accepting_block_time": 1786400253370,
+  "inputs": [
+    {
+      "previous_outpoint_address": "kaspa:prc4xx5g9gy5newl2vy26n354qfhz0wa2negyurp9ut5hvcvqdxzca2qp7lfh",
+      "previous_outpoint_amount": 60287842000000,
+      "previous_outpoint_hash": "32a38db4037a1715791b012b72690b40fe74f76ec7b4bba8ef41a57a94ec7048",
+      "previous_outpoint_index": "0"
+    },
+    {
+      "previous_outpoint_address": "kaspa:pztgxy9kc4vnquk9z0rqutmvlj0fgqlnmxtugn2thvljjzgjxxndsftysukuv",
+      "previous_outpoint_amount": 50000000,
+      "previous_outpoint_hash": "32a38db4037a1715791b012b72690b40fe74f76ec7b4bba8ef41a57a94ec7048",
+      "previous_outpoint_index": "1"
+    },
+    {
+      "previous_outpoint_address": "kaspa:pqf3n9rzkg9yy2jeyjyyrm69jz5sqn707r0xz60jzqvahg06qcnmy88w34aqz",
+      "previous_outpoint_amount": 50000000,
+      "previous_outpoint_hash": "23ccd862da248db38fa44248e228685350f04995ff93b93e7dfb8fa5fa4712a3",
+      "previous_outpoint_index": "2"
+    },
+    {
+      "previous_outpoint_address": "kaspa:qzj9krswlhhx5ec5gf5mgkljppz73cu24guyg5ccgz7pngtqnagpq9yh0hu2s",
+      "previous_outpoint_amount": 10000000000000,
+      "previous_outpoint_hash": "c7ae2ed15fa13d56ea5ccdf8a76d17891e4a0cfa6158ca45d1a4db725c133b7f",
+      "previous_outpoint_index": "0"
+    }
+  ],
+  "outputs": [
+    {
+      "amount": 70187842000000,
+      "index": 0,
+      "script_public_key_address": "kaspa:ppdk2h3cna4st2gk98tqlth4ddwa96c9ftujhwvn7hrzv33257ux5cea0zjmm"
+    },
+    {
+      "amount": 50000000,
+      "index": 1,
+      "script_public_key_address": "kaspa:pz9h75m82z9gqe8pjj3hk9yemxatqyzrl2g05kw8lhz7mqm29sje6cerq96sf"
+    },
+    {
+      "amount": 50000000,
+      "index": 2,
+      "script_public_key_address": "kaspa:pqt7996xzs2nk7t8va9a98kjlam7wsn0qrcjej9uvq4f6fuxy79cwty4keanz"
+    },
+    {
+      "amount": 25810668826,
+      "index": 3,
+      "script_public_key_address": "kaspa:qz5enng5vzgpe4jk9avc2eznuyxkqtsx49hstsrvczm4j36sr0k5ykzjmdvdr"
+    },
+    {
+      "amount": 69300000000,
+      "index": 4,
+      "script_public_key_address": "kaspa:qqrqqdwseyk3yw5084es9xkrz0vcnj8qrv58ey8l8r4ahwftqpndu996yu2dd"
+    },
+    {
+      "amount": 4862780454,
+      "index": 5,
+      "script_public_key_address": "kaspa:qzj9krswlhhx5ec5gf5mgkljppz73cu24guyg5ccgz7pngtqnagpq9yh0hu2s"
+    }
+  ],
+  "transaction_id": "d83b3ac5c12af6cf27612361d4eb5ef408e61b840e0c3e23716c029a66ecb827"
+}
+

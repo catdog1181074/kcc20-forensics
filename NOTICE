@@ -1,0 +1,14 @@
+kcc20-forensics
+Copyright 2026 kcc20-forensics contributors
+
+This distribution contains newly authored software licensed under Apache-2.0.
+
+The project can retrieve public data from Kaspa REST and other user-configured
+services. Retrieved data is not bundled by default and remains subject to the
+applicable source terms. The small fixture under fixtures/public is a reduced
+representation of immutable public blockchain transaction data; its source URL
+and transaction identifier are documented beside it.
+
+Runtime dependencies are not copied into this repository. Their licenses are
+reported during release validation from installed package metadata; see
+docs/dependency-licenses.md.

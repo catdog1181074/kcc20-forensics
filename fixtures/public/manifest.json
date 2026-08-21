@@ -1,0 +1,10 @@
+{
+  "fixture_path": "fixtures/public/kaspa_tx_d83b3ac5_normalized.json",
+  "fixture_sha256": "2e25fb46a9f8362ed1bbc55f509933bb1a82c30b726469691e1c437688bc6a79",
+  "normalization": "Reduced to transaction ID, accepting block time, resolved inputs, and outputs required for exact ledger regression.",
+  "retrieved_utc": "2026-08-20T21:53:51Z",
+  "schema_version": "1.0",
+  "source_response_sha256_at_retrieval": "27b10b843649e07158b6a4d5874523998b06090d454aa554d8021e3df3757b6a",
+  "source_url": "https://api.kaspa.org/transactions/d83b3ac5c12af6cf27612361d4eb5ef408e61b840e0c3e23716c029a66ecb827?resolve_previous_outpoints=light",
+  "transaction_id": "d83b3ac5c12af6cf27612361d4eb5ef408e61b840e0c3e23716c029a66ecb827"
+}

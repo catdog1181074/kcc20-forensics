@@ -1,0 +1,36 @@
+{
+  "edges": [
+    {
+      "amount_sompi": 125000000,
+      "attribution_warning": "A direct transfer does not by itself identify common control.",
+      "evidence_strength": "DIRECT_TRANSACTIONAL",
+      "first_seen": "2026-01-01T00:00:00Z",
+      "last_seen": "2026-01-01T00:00:00Z",
+      "relationship_type": "kas_transfer",
+      "service_boundary": false,
+      "source": "kaspa:qzj9krswlhhx5ec5gf5mgkljppz73cu24guyg5ccgz7pngtqnagpq9yh0hu2s",
+      "target": "kaspa:qz5enng5vzgpe4jk9avc2eznuyxkqtsx49hstsrvczm4j36sr0k5ykzjmdvdr",
+      "token_amount": null,
+      "transaction_ids": [
+        "d83b3ac5c12af6cf27612361d4eb5ef408e61b840e0c3e23716c029a66ecb827"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "address": "kaspa:qzj9krswlhhx5ec5gf5mgkljppz73cu24guyg5ccgz7pngtqnagpq9yh0hu2s",
+      "balance": null,
+      "label": "example subject",
+      "service_classification": null,
+      "token_id": null
+    },
+    {
+      "address": "kaspa:qz5enng5vzgpe4jk9avc2eznuyxkqtsx49hstsrvczm4j36sr0k5ykzjmdvdr",
+      "balance": null,
+      "label": "example counterparty",
+      "service_classification": null,
+      "token_id": null
+    }
+  ]
+}
+
